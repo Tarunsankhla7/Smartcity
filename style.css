@@ -1,0 +1,899 @@
+* {
+    margin: auto;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    list-style: none;
+    text-decoration: none;
+
+}
+
+.modaloverlay {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+}
+
+.modal {
+    width: 480px;
+    height: 400px;
+    padding: 10px 10px;
+    left: 50%;
+    top: -1000px;
+    transform: translate(-50%, -50%);
+    position: fixed;
+    background: rgb(255, 255, 255);
+    transition: 0.5s;
+}
+
+.micon {
+    display: none;
+}
+
+.mobilehamburger {
+    display: none;
+}
+
+.modal h3 {
+    padding: 10px;
+}
+
+.modal h5 {
+    padding: 10px;
+}
+
+.modal input {
+    border: 1px solid black;
+    margin-bottom: 10px;
+    width: 100%;
+    padding: 8px 10px;
+}
+
+.modal button {
+    border: 1px solid black;
+    margin-bottom: 10px;
+    width: 100%;
+    background-image: linear-gradient(to right, #4a9c46, #3db138, #40d954, #5cc044, #4b9f45);
+    padding: 12px 10px;
+    border: none;
+    color: white;
+}
+
+.responsiveheader {
+    display: none;
+}
+
+header {
+    width: 100%;
+    height: 80px;
+    top: 0;
+    position: fixed;
+    padding: 10px 10px;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header i {
+    display: none;
+}
+
+.header-left img {
+    left: 0;
+}
+
+.header-right {
+    display: flex;
+}
+
+.header-right nav ul {
+    display: flex;
+}
+
+.header-right nav ul li {
+    font-size: 15px;
+    color: #004282;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+.bookonline {
+    padding: 5px 10px;
+    margin: 10px;
+    background-image: linear-gradient(to right, #4a9c46, #3db138, #40d954, #5cc044, #4b9f45);
+    border: none;
+    font-weight: bold;
+    font-size: 15px;
+    color: white;
+    cursor: pointer;
+}
+
+.callus {
+    padding: 5px 10px;
+    margin: 10px;
+    color: #f3842f;
+    background: transparent;
+    font-weight: bold;
+    border: 2px solid #f3842f;
+    font-size: 15px;
+}
+
+.banner-section {
+    background-size: cover;
+    height: 100vh;
+}
+
+.banner-section img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+.freesitevisit {
+    width: 100%;
+    height: 200px;
+    background-color: #004282;
+}
+
+.contentfreevisit {
+    max-width: 1170px;
+    padding: 20px 20px;
+}
+
+.contentfreevisit h3 {
+    color: white;
+    font-size: 30px;
+    margin-bottom: 14px;
+    padding-top: 20px;
+}
+
+.enterdetails {
+    max-width: 1170px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: center;
+    gap: 2px;
+}
+
+.enterdetails input {
+    padding: 10px 10px;
+    width: 240px;
+}
+
+.enterdetails button {
+    padding: 10px 10px;
+    background-image: linear-gradient(to right, #4a9c46, #3db138, #40d954, #5cc044, #4b9f45);
+    border: none;
+    width: 240px;
+    font-weight: bold;
+    font-size: 15px;
+    color: white;
+}
+
+.whysmartcity {
+    width: 100%;
+    background-color: #f3f3f3;
+    padding-top: 50px;
+    text-align: center;
+}
+
+.whysmartcity h3 {
+    font-size: 30px;
+    color: #306598;
+}
+
+.whysmartcity h5 {
+    font-size: 16px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.contentsmartcity {
+    max-width: 1170px;
+    height: 200px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+
+}
+
+.contentsmartcity img {
+    width: 73%;
+}
+
+.inncontentsmartcity {
+    padding: 10px 10px;
+}
+
+.projectoverview {
+    padding: 40px 5px;
+    color: #fff;
+}
+
+.midprojectoverview {
+    max-width: 1170px;
+    display: flex;
+
+}
+
+.projectcontent {
+    padding-left: 15px;
+}
+
+.projectcontent h4 {
+    padding: 15px 10px;
+    color: #306598;
+    margin-bottom: 16px;
+    font-size: 24px;
+    top: 0px;
+
+}
+
+.projectcontent p {
+    color: black;
+    font-size: 14px;
+    line-height: 25px;
+    margin-bottom: 12px;
+}
+
+.projectcontent h6 {
+    padding-bottom: 5px;
+}
+
+.projectcontent button {
+    padding: 10px;
+    color: white;
+    background-image: linear-gradient(to right, #4a9c46, #3db138, #40d954, #5cc044, #4b9f45);
+    border: none;
+}
+
+.morethanjustplot {
+    max-width: 100%;
+
+    background-color: #f3f3f3;
+
+}
+
+.midmorethanjustplot {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1170px;
+    padding: 15px 0px;
+    margin: auto;
+
+}
+
+.block1 {
+    flex-basis: 30%;
+}
+
+.contentmorethanjustplot {
+    display: flex;
+    align-items: center;
+    padding: 5px 5px;
+}
+
+.contentmorethanjustplot img {
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.contentmorethanjustplot h4 {
+    padding-left: 10px;
+    font-size: 18px;
+}
+
+.block2image {
+    flex-basis: 30%;
+}
+
+.block3 {
+    flex-basis: 30%;
+
+}
+
+.block3 block1 {
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.morethanjustplot h3 {
+    padding-top: 20px;
+    font-size: 30px;
+    color: #306598;
+    text-align: center;
+}
+
+.morethanjustplot h5 {
+    font-size: 16px;
+    text-align: center;
+    padding-top: 15px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 15px;
+    font-weight: normal;
+    line-height: 28px;
+}
+
+
+.rebaapprovedproject {
+    max-width: 100%;
+    margin: 40px 0px;
+
+    text-align: center;
+
+}
+
+.rebaapprovedproject img {
+    max-width: 250px;
+    max-height: 250px;
+
+}
+
+.rebaapprovedproject p {
+    font-weight: bold;
+    font-size: 18px;
+    padding: 15px 0px;
+}
+
+.contentforreba {
+    max-width: 1170px;
+    padding: 15px 5px;
+}
+
+.contentforreba p {
+    font-size: 14px;
+    line-height: 25px;
+    font-weight: normal;
+    padding-bottom: 15px;
+}
+
+.plotdetails {
+    max-width: 1170px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.plot {
+    width: 250px;
+    height: 250px;
+    margin-top: 10px;
+    box-shadow: 0px 2px 10px 2px #ccc;
+
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.plot img {
+    padding-top: 50px;
+}
+
+.plot h3 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.plot h4 {
+    font-size: 16px;
+}
+
+.pricelist h3 {
+    padding: 30px 0px;
+    font-size: 30px;
+    color: #306598;
+    text-align: center;
+}
+
+.pricelist h5 {
+    padding: 10px 0px;
+    font-size: 16px;
+    color: #306598;
+    text-align: center;
+}
+
+.smartcitydetails {
+    max-width: 1170px;
+    margin-top: 15px;
+    text-align: center;
+    color: white;
+    padding: 15px 0px;
+    background-color: #004282;
+}
+
+.pricesizedetails {
+    max-width: 1170px;
+    box-shadow: 0px 2px 10px 1px #ccc;
+    text-align: center;
+    display: flex;
+    color: white;
+    padding: 15px 0px;
+    background-color: #004282;
+}
+
+.plotsize {
+    flex-basis: 40%;
+    border-right: 1px solid #ccc;
+}
+
+.plotprice {
+    flex-basis: 58%;
+}
+
+.pricesizedetails1 {
+    max-width: 1170px;
+
+    text-align: center;
+    display: flex;
+
+    padding: 0px 0px;
+
+}
+
+.plotsize1 {
+    flex-basis: 40%;
+    padding: 8px 0px;
+    background-color: rgb(196, 196, 196);
+    color: black;
+    text-align: center;
+}
+
+.plotprice1 {
+    flex-basis: 58%;
+    padding: 8px 0px;
+    background-color: rgb(255, 255, 255);
+    color: black;
+    text-align: center;
+}
+
+.sitevisitslide img {
+    padding-top: 50px;
+    display: block;
+
+    margin: auto;
+}
+
+.heighlightofsmartcity {
+    max-width: 100%;
+}
+
+.heighlightofsmartcity h3 {
+    padding: 30px 0px;
+    font-size: 30px;
+    color: #306598;
+    text-align: center;
+}
+
+.cityheighlight {
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.contentheighlight {
+   
+    text-align: center;
+    padding: 20px 10px;
+
+}
+
+.booksitevisit {
+    padding: 15px 20px;
+    text-align: center;
+    color: white;
+    background-color: #f3842f;
+    box-shadow: 0px 2px 10px 1px #000000;
+    margin: 0 auto;
+    display: block;
+    margin: auto;
+    margin-top: 40px;
+
+}
+
+.experiencethelocation h3 {
+    padding: 30px 0px;
+    font-size: 30px;
+    color: #306598;
+    text-align: center;
+}
+
+.experiencethelocation p {
+    text-align: center;
+    color: black;
+    font-size: 16px;
+    padding: 8px 0px;
+}
+
+.youtubelink {
+    margin: auto;
+    width: 100%;
+    padding: 20px 20px;
+}
+
+.siteplan {
+    max-width: 100%;
+}
+
+.siteplan h3 {
+    padding: 30px 0px;
+    font-size: 30px;
+    color: #306598;
+    text-align: center;
+}
+
+.siteplan p {
+    padding: 30px 0px;
+    font-size: 16px;
+    color: black;
+    text-align: center;
+}
+
+.sitemap1 img {
+    display: block;
+    margin: auto;
+    padding: 20px 0px;
+    width: 50%;
+}
+
+.sitemap2 img {
+    display: block;
+    margin: auto;
+    padding: 20px 0px;
+    width: 55%;
+}
+
+.downloadbrochure {
+    padding: 15px 20px;
+    text-align: center;
+    color: white;
+    background-color: #f3842f;
+    box-shadow: 0px 2px 10px 1px #000000;
+    margin: 0 auto;
+    display: block;
+    margin: auto;
+    margin-top: 40px;
+
+}
+
+.googlemap {
+    width: 100%;
+    height: 400px;
+    margin: 20px 10px;
+    background-color: lightskyblue;
+}
+
+.importantlandmark h3 {
+    padding: 80px 0px;
+    font-size: 30px;
+    color: #306598;
+    text-align: center;
+}
+
+.implanddetails {
+    max-width: 800px;
+    margin: auto;
+
+}
+
+.quest {
+    border: 1px solid black;
+    margin-bottom: 10px;
+}
+
+.quest h3 {
+    border-bottom: 2px solid black;
+    padding: 10px 10px;
+    cursor: pointer;
+}
+
+.ans {
+    padding: 10px;
+    display: none;
+}
+
+.ansshow {
+    display: block;
+}
+
+.opener ul li {
+    font-size: 16px;
+    line-height: 20px;
+}
+
+.amenities h3 {
+    padding-bottom: 30px;
+    padding-top: 80px;
+    font-size: 30px;
+    color: #306598;
+    text-align: center;
+}
+
+.amenities p {
+    padding: 10px 0px;
+    font-size: 16px;
+    color: black;
+    text-align: center;
+}
+
+.amenitiesdetails {
+    max-width: 1000px;
+    margin: auto;
+    border: 1px solid black;
+    height: 200px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 5px;
+    text-align: center;
+    align-items: center;
+}
+
+.amenitiesdetails h4 {
+    font-weight: normal;
+    font-size: 16px;
+    padding-top: 5px;
+}
+
+.faqsn>h3 {
+    padding-bottom: 30px;
+    padding-top: 80px;
+    font-size: 30px;
+    color: #306598;
+    text-align: center;
+}
+
+.faqsn>p {
+    padding: 10px 0px;
+    font-size: 16px;
+    color: black;
+    text-align: center;
+}
+
+.galleryy {
+    width: 100%;
+}
+
+.galleryy>h3 {
+    padding-bottom: 30px;
+    padding-top: 80px;
+    font-size: 30px;
+    color: #306598;
+    text-align: center;
+}
+
+.gallerymid {
+    max-width: 1170px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.galleryimg {
+    width: 100%;
+    height: 200px;
+}
+
+.galleryimg img {
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+
+}
+/* Gallery images hover */
+.galleryimg img {
+    width: 100%;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.galleryimg img:hover {
+    transform: scale(1.05);
+}
+
+/* MODAL BACKGROUND */
+.image-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(6px);
+    justify-content: center;
+    align-items: center;
+}
+
+/* MODAL IMAGE */
+.modal-img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    animation: zoomIn 0.3s ease;
+}
+
+/* CLOSE BUTTON */
+.image-modal .close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 35px;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* ANIMATION */
+@keyframes zoomIn {
+    from {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+
+.homeloan {
+    width: 100%;
+    margin: 40px 0px;
+}
+
+.homeloan>h3 {
+    padding-bottom: 30px;
+    padding-top: 80px;
+    font-size: 30px;
+    color: #306598;
+    text-align: center;
+}
+
+.homeloan>p {
+    padding: 10px 0px;
+    font-size: 16px;
+    color: black;
+    text-align: center;
+}
+
+.midhomeloan {
+    max-width: 1170px;
+    margin: auto;
+    padding: 20px 0px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px
+}
+
+.midhomeloanblock {
+    max-width: 165px;
+    max-height: 160px;
+    margin: auto;
+    align-items: center;
+    padding: 10px;
+    border: none;
+
+    background-color: white;
+    box-shadow: 0px 0px 15px 1px #535353;
+}
+
+.midhomeloanblock img {
+    object-fit: cover;
+    overflow: hidden;
+    width: 100%;
+
+}
+
+.scheduleyourvisit {
+    width: 100%;
+    background-color: #f3f3f3;
+    height: 515px;
+    padding: 20px;
+}
+
+.midschedulevisit {
+    max-width: 1170px;
+    max-height: 500px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border: 5px solid #004282;
+    display: flex;
+}
+
+.midschedulevisitimage {
+    max-width: 550px;
+    max-height: 345px;
+}
+
+.midschedulevisitimage img {
+    height: 130%;
+    object-fit: cover;
+    overflow: hidden;
+    width: 100%;
+    left: 0;
+}
+
+.midschedulevisitcontent {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.midschedulevisitcontent h4 {
+    font-size: 28px;
+    padding-bottom: 30px;
+    color: #306598;
+
+}
+
+.midschedulevisitcontent p {
+    font-size: 16px;
+    line-height: 16px;
+    padding-bottom: 30px;
+    color: #306598;
+
+}
+
+.midschedulevisitcontent button {
+    padding: 10px 10px;
+    background-image: linear-gradient(to right, #4a9c46, #3db138, #40d954, #5cc044, #4b9f45);
+    border: none;
+    width: 240px;
+    font-weight: bold;
+    font-size: 15px;
+    color: white;
+}
+
+footer {
+    max-width: 100%;
+    background-color: #306598;
+
+}
+
+.footermid {
+    padding: 80px 40px;
+    margin: auto;
+    max-width: 1170px;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.Speciallaunch h4 {
+    line-height: 40px;
+    font-size: 24px;
+}
+
+.contectdetails h4 {
+    padding-bottom: 10px;
+    font-size: 16px;
+}
+
+.contectdetails h5 {
+    padding-bottom: 10px;
+    font-weight: normal;
+    font-size: 16px;
+}
+
+.contectdetails h6 {
+
+    font-weight: normal;
+    font-size: 16px;
+}
+
+.copyrightcontent h4 {
+    text-align: center;
+    line-height: 18px;
+    font-size: 14px;
+    color: white;
+    padding-bottom: 100px;
+    font-weight: normal;
+
+}
